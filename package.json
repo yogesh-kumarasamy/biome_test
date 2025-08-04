@@ -1,0 +1,46 @@
+{
+	"name": "portfolio-vite",
+	"version": "1.0.0",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc && vite build",
+		"preview": "vite preview",
+		"biome:check": "biome check .",
+		"biome:check:write": "biome check --write .",
+		"biome:check:unsafe": "biome check --write --unsafe .",
+		"biome:lint": "biome lint .",
+		"biome:lint:write": "biome lint --write .",
+		"biome:lint:unsafe": "biome lint --write --unsafe .",
+		"biome:format": "biome format .",
+		"biome:format:write": "biome format --write .",
+		"biome:ci": "biome ci .",
+		"format": "biome format .",
+		"format:write": "biome format --write .",
+		"check": "biome check .",
+		"check:fix": "biome check --write .",
+		"check:unsafe": "biome check --write --unsafe .",
+		"quality": "biome check . && tsc --noEmit",
+		"quality:fix": "biome check --write . && tsc --noEmit"
+	},
+	"dependencies": {
+		"clsx": "^2.0.0",
+		"lucide-react": "^0.263.1",
+		"react": "^18.2.0",
+		"react-dom": "^18.2.0",
+		"react-router-dom": "^6.15.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.1.2",
+		"@types/node": "^24.0.15",
+		"@types/react": "^18.2.20",
+		"@types/react-dom": "^18.2.7",
+		"@vitejs/plugin-react": "^4.0.4",
+		"autoprefixer": "^10.4.15",
+		"postcss": "^8.4.28",
+		"tailwindcss": "^3.3.3",
+		"typescript": "^5.1.6",
+		"vite": "^4.4.9"
+	}
+}

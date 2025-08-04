@@ -1,0 +1,63 @@
+# Lefthook configuration for Biome
+# https://github.com/evilmartians/lefthook
+
+# Pre-commit hooks - run on every commit
+pre-commit:
+  parallel: true
+  commands:
+    # Format and fix linting issues automatically
+    biome-check:
+      glob: "*.{js,jsx,ts,tsx,json,css,graphql}"
+      run: biome check --write {staged_files}
+      stage_fixed: true
+    
+    # TypeScript type checking (no fixes, just validation)
+    typescript:
+      glob: "*.{ts,tsx}"
+      run: tsc --noEmit
+      
+  scripts:
+    # Alternative: Run on all files if you prefer
+    # "biome-all":
+    #   runner: bash
+    #   run: npm run check:fix
+
+# Pre-push hooks - run before pushing to remote
+pre-push:
+  parallel: true
+  commands:
+    # Full quality check before push
+    biome-ci:
+      run: biome ci .
+      
+    # TypeScript compilation check
+    typescript-check:
+      run: tsc --noEmit
+      
+    # Build check to ensure everything compiles
+    build-check:
+      run: npm run build
+
+# Commit message validation (optional)
+commit-msg:
+  commands:
+    # Uncomment if you want to enforce conventional commits
+    # conventional-commit:
+    #   run: |
+    #     if ! grep -qE "^(feat|fix|docs|style|refactor|test|chore)(\(.+\))?: .+$" "$1"; then
+    #       echo "Commit message must follow conventional commit format"
+    #       echo "Example: feat(auth): add login functionality"
+    #       exit 1
+    #     fi
+
+# Skip hooks for specific scenarios
+skip_output:
+  - meta
+  - success
+
+# Remote configuration (optional)
+# If you want to enforce hooks across the team
+remotes:
+  - git_url: https://github.com/your-org/your-repo.git
+    ref: main
+    config: lefthook.yml

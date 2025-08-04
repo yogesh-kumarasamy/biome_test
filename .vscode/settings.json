@@ -1,0 +1,100 @@
+{
+	// Editor settings
+	"editor.formatOnSave": true,
+	"editor.formatOnPaste": true,
+	"editor.formatOnType": false,
+	"editor.codeActionsOnSave": {
+		"quickfix.biome": "explicit",
+		"source.organizeImports.biome": "explicit",
+		"source.fixAll.biome": "explicit"
+	},
+	"editor.defaultFormatter": "biomejs.biome",
+
+	// Biome as default formatter for specific file types
+	"[javascript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[javascriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescript]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[typescriptreact]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[json]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+	"[jsonc]": {
+		"editor.defaultFormatter": "biomejs.biome"
+	},
+
+	// CSS/Tailwind settings
+	"css.validate": false,
+	"tailwindCSS.emmetCompletions": true,
+	"tailwindCSS.includeLanguages": {
+		"typescript": "typescript",
+		"typescriptreact": "typescriptreact"
+	},
+
+	// TypeScript settings
+	"typescript.preferences.importModuleSpecifier": "relative",
+	"typescript.suggest.autoImports": true,
+	"typescript.updateImportsOnFileMove.enabled": "always",
+
+	// React settings
+	"emmet.includeLanguages": {
+		"typescriptreact": "html",
+		"javascriptreact": "html"
+	},
+	"emmet.triggerExpansionOnTab": true,
+
+	// File associations
+	"files.associations": {
+		"*.css": "tailwindcss"
+	},
+
+	// Auto save
+	"files.autoSave": "onFocusChange",
+
+	// Explorer settings
+	"explorer.fileNesting.enabled": true,
+	"explorer.fileNesting.patterns": {
+		"*.ts": "${capture}.js",
+		"*.tsx": "${capture}.js",
+		"package.json": "package-lock.json,pnpm-lock.yaml,yarn.lock",
+		"tsconfig.json": "tsconfig.*.json",
+		"vite.config.*": "vitest.config.*",
+		"tailwind.config.*": "postcss.config.*"
+	},
+
+	// Search settings
+	"search.exclude": {
+		"**/node_modules": true,
+		"**/dist": true,
+		"**/build": true,
+		"**/.git": true,
+		"**/coverage": true
+	},
+
+	// Terminal settings
+	"terminal.integrated.defaultProfile.osx": "zsh",
+
+	// Breadcrumbs
+	"breadcrumbs.enabled": true,
+
+	// IntelliSense settings
+	"typescript.inlayHints.parameterNames.enabled": "literals",
+	"typescript.inlayHints.variableTypes.enabled": false,
+	"typescript.inlayHints.propertyDeclarationTypes.enabled": true,
+	"typescript.inlayHints.functionLikeReturnTypes.enabled": true,
+
+	// Git settings
+	"git.autofetch": true,
+	"git.confirmSync": false,
+
+	// Workbench settings
+	"workbench.editor.enablePreview": false,
+	"workbench.editor.closeOnFileDelete": true
+}

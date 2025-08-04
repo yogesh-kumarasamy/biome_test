@@ -1,0 +1,44 @@
+Total rules in biome across languages - 340
+
+In js rules group,
+a11y - 35
+complexity - 39
+correctness - 42
+nursery - 46
+performance - 8
+security - 4
+style - 58
+suspicious - 73 
+
+Total - 305
+
+in CSS rules group,
+ally - 1
+correctness - 12
+nursery - 3
+suspicious - 9
+Total - 25
+
+in graphQl rules group,
+nursery - 2
+style - 1
+suspicious - 1
+Total - 4
+
+in JSON rules group,
+nursery - 1
+suspicious - 1
+Total - 2
+
+Counted Total: 336 rules
+Missing: 4 rules (likely HTML/config/generic rules)
+
+Recommended rules - 195 (2 reduced for redundancy)
+in JS - 171
+in CSS - 23 - 1(1 redundant in js)
+in graphQl - 2
+in JSON - 1 - 1(1 redundant in js)
+
+what was redundant?
+noDuplicateObjectKeys - suspicious - exist both in js and json
+noIrregularWhitespace - suspicious - exist both in js and css
